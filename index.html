@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asisten Event - Course Project</title>
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>Helpdesk Event Assistant</h2>
+            <p>Tanya apa saja seputar jadwal, tiket, dan rangkaian acara!</p>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">Halo! Selamat datang di pusat informasi event kami. Ada yang bisa saya bantu terkait jadwal, pembicara, atau registrasi acara?</div>
+        </div>
+        <form class="chat-input-area" id="chatForm">
+            <input type="text" id="userInput" placeholder="Ketik pertanyaan seputar event..." autocomplete="off" required>
+            <button type="submit" id="sendButton">Kirim</button>
+        </form>
+    </div>
+
+    <!-- Konfigurasi Import Map untuk Google Gen AI SDK -->
+    <script type="importmap">
+      {
+        "imports": {
+          "@google/genai": "https://esm.run/@google/genai"
+        }
+      }
+    </script>
+
+    <!-- Menghubungkan file JavaScript eksternal -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>
